@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página não encontrada | Estrela Cerrado</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --terra: #C1602C;
+      --pequi: #E8A820;
+      --verde: #3D6B4F;
+      --areia: #F5EDD6;
+      --escuro: #1E1A16;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--areia);
+      color: var(--escuro);
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .soap-emoji {
+      font-size: 6rem;
+      display: block;
+      margin-bottom: 1rem;
+      animation: slip 1.5s ease infinite alternate;
+    }
+    .code {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(5rem, 15vw, 8rem);
+      font-weight: 700;
+      color: var(--terra);
+      line-height: 1;
+      margin-bottom: .5rem;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      color: var(--escuro);
+      margin-bottom: .75rem;
+    }
+    p {
+      font-size: 1rem;
+      color: #6B6560;
+      max-width: 420px;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .875rem 2rem;
+      background: var(--terra);
+      color: #fff;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background .25s, transform .25s;
+    }
+    .btn:hover { background: #a8501f; transform: translateY(-2px); }
+
+    .deco {
+      margin-top: 3rem;
+      font-size: .8rem;
+      color: rgba(30,26,22,.35);
+      font-style: italic;
+    }
+
+    @keyframes slip {
+      0%   { transform: rotate(-8deg) translateY(0); }
+      100% { transform: rotate(8deg)  translateY(12px); }
+    }
+  </style>
+</head>
+<body>
+  <span class="soap-emoji" role="img" aria-label="sabonete escorregando">🧼</span>
+  <p class="code">404</p>
+  <h1>Esse sabonete escorregou!</h1>
+  <p>
+    Parece que a página que você procura foi levada pelo vento do Cerrado.<br>
+    Mas não se preocupe — a loja está inteira do outro lado.
+  </p>
+  <a href="index.html" class="btn">
+    ← Voltar para a loja
+  </a>
+  <p class="deco">"O Cerrado sempre acha um caminho."</p>
+</body>
+</html>
+
